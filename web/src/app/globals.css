@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --sd-bg: #0b0f17;
+  --sd-card: #121824;
+  --sd-surface: #182030;
+  --sd-border: #253248;
+  --sd-fg: #e6edf7;
+  --sd-muted: #8b9bb4;
+  --sd-primary: #3b82f6;
+  --sd-primary-fg: #ffffff;
+  --sd-success: #22c55e;
+  --sd-warning: #f59e0b;
+  --sd-error: #ef4444;
+}
+
+html,
+body {
+  background-color: var(--sd-bg);
+  color: var(--sd-fg);
+  margin: 0;
+  padding: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.sd-badge-success {
+  background-color: color-mix(in srgb, var(--sd-success) 16%, transparent);
+  color: var(--sd-success);
+  border: 1px solid color-mix(in srgb, var(--sd-success) 35%, transparent);
+}
+
+.sd-badge-error {
+  background-color: color-mix(in srgb, var(--sd-error) 16%, transparent);
+  color: var(--sd-error);
+  border: 1px solid color-mix(in srgb, var(--sd-error) 35%, transparent);
+}
+
+.sd-badge-warning {
+  background-color: color-mix(in srgb, var(--sd-warning) 16%, transparent);
+  color: var(--sd-warning);
+  border: 1px solid color-mix(in srgb, var(--sd-warning) 35%, transparent);
+}
+
+.sd-badge-primary {
+  background-color: color-mix(in srgb, var(--sd-primary) 16%, transparent);
+  color: var(--sd-primary);
+  border: 1px solid color-mix(in srgb, var(--sd-primary) 35%, transparent);
+}
+
+.sd-card-active {
+  border-color: var(--sd-primary);
+  background-color: color-mix(in srgb, var(--sd-primary) 10%, var(--sd-card));
+}
